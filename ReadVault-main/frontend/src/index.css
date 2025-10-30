@@ -1,0 +1,243 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  --background-color: #212529;
+  --section-color: #343a40;
+  --nav-color: #157bb3;
+  --text-color: #ffffff; /* Default text color */
+}
+
+.light-theme {
+  --background-color: #ffffff;
+  --section-color: #f0f0f0;
+  --nav-color: #007bff;
+  --text-color: #000000; /* Dark text for light theme */
+}
+
+.dark-theme {
+  --background-color: #212529;
+  --section-color: #343a40;
+  --nav-color: #157bb3;
+  --text-color: #ffffff;
+}
+
+.solarized-theme {
+  --background-color: #fdf6e3;
+  --section-color: #eee8d5;
+  --nav-color: #b58900;
+  --text-color: #657b83; /* Solarized text color */
+}
+
+/* New Themes */
+.forest-theme {
+  --background-color: #2b3a2f;
+  --section-color: #3e5641;
+  --nav-color: #6b8e23;
+  --text-color: #e0f2e9;
+}
+
+.ocean-theme {
+  --background-color: #011f4b;
+  --section-color: #03396c;
+  --nav-color: #005b96;
+  --text-color: #d9faff;
+}
+
+.sunset-theme {
+  --background-color: #ffcb2d; /* Bright orange for background */
+  --section-color: #00000070; /* Tomato red for sections */
+  --nav-color: #1f130167; /* Coral for navigation */
+  --text-color: #fffaf0; /* Floral white for text */
+}
+
+.desert-theme {
+  --background-color: #edc9af; /* Sandy beige */
+  --section-color: #c19a6b; /* Desert brown */
+  --nav-color: #8b4513; /* Saddle brown */
+  --text-color: #5c4033; /* Dark brown */
+}
+
+.midnight-theme {
+  --background-color: #343a40; /* Deep black */
+  --section-color: #4d5155; /* Dark gray */
+  --nav-color: #4d5155; /* Medium gray */
+  --text-color: #e9ecef; /* Light gray */
+}
+
+.pastel-theme {
+  --background-color: #3f8c8c; /* Cornsilk */
+  --section-color: #60a69f; /* Light pink */
+  --nav-color: #60a69f; /* Soft pastel blue */
+  --text-color: #fff; /* Warm brown */
+}
+
+.neon-theme {
+  --background-color: #1a1a1a; /* Deep black */
+  --section-color: #363535ba; /* Darker gray */
+  --nav-color: #00ff80cb; /* Neon spring green */
+  --text-color: #00ff7f; /* Neon pink */
+}
+
+.autumn-theme {
+  --background-color: #fffaf0; /* Floral white */
+  --section-color: #cd853f; /* Peru */
+  --nav-color: #8b4513; /* Saddle brown */
+  --text-color: #891501; /* Tomato */
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.bg-section-900 {
+  background-color: var(--section-color);
+}
+
+.bg-nav-900 {
+  background-color: var(--nav-color);
+}
+
+.text-white {
+  color: var(--text-color);
+}
+
+.text-text {
+  color: var(--text-color); /* Ensure text-text maps to --text-color */
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar {
+  width: 0;
+  color: #157bb3;
+}
+
+.clock {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: absolute;
+  top: 15%;
+  left: -15%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 2px 30px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  color: #444;
+  background-color: rgba(255, 255, 255, 0.89);
+  text-align: center;
+}
+
+.clock::after {
+  background: #aaa;
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 2px solid #fff;
+}
+
+.hour_hand {
+  position: absolute;
+  width: 4px;
+  height: 30px;
+  background: #222;
+  top: 30%;
+  left: 49%;
+  transform-origin: bottom;
+}
+
+.min_hand {
+  position: absolute;
+  width: 2px;
+  height: 42px;
+  background: #444;
+  top: 22.5%;
+  left: 49%;
+  transform-origin: bottom;
+}
+
+.sec_hand {
+  position: absolute;
+  width: 1.5px;
+  height: 59px;
+  background: red;
+  top: 10.5%;
+  left: 50%;
+  transform-origin: bottom;
+}
+
+.clock span {
+  position: absolute;
+  font-family: "Source Sans Pro", sans-serif;
+  font-weight: 700;
+}
+
+.twelve {
+  top: 5px;
+  left: 46%;
+}
+
+.one {
+  top: 10%;
+  right: 26%;
+}
+
+.eleven {
+  top: 10%;
+  left: 26%;
+}
+
+.two {
+  top: 25%;
+  right: 10%;
+}
+
+.three {
+  right: 6px;
+  top: 46%;
+}
+
+.four {
+  right: 18px;
+  top: 67%;
+}
+
+.five {
+  right: 40px;
+  top: 80%;
+}
+
+.six {
+  bottom: 3px;
+  left: 50%;
+}
+
+.seven {
+  left: 46px;
+  top: 82%;
+}
+
+.eight {
+  left: 25px;
+  top: 67%;
+}
+
+.nine {
+  left: 7px;
+  top: 46%;
+}
+
+.ten {
+  top: 25%;
+  left: 10%;
+}
